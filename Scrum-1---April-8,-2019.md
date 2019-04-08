@@ -6,5 +6,4 @@
 
 `Nathan` is working on updating the Sprint wiki and making small changes to the style components of the site. He has begun on the presentation aspect of the project.
 
-# Photos
-![hello](https://imgur.com/2cQRBJL)
+
