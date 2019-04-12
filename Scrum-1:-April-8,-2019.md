@@ -1,3 +1,9 @@
+# Attendance
+
+`Nathan Chong`: present
+`Alen Niu`: present
+
+
 # Tasks
 
 `Alen` continues to work on a separate profile page for clients to be able to view their online profile. This is one of the requirements we decided on, as mentioned in the Sprint Backlog. He also is beginning to work on customization and personalization to the site. 
@@ -9,3 +15,5 @@
 
 # Accomplishments
 
+Completed sprint wiki <br>
+Updated sprint backlog <br> 
