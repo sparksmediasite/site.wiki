@@ -14,3 +14,4 @@ Implemented additional buttons and functionalities `Alen` <br>
 Created ability to edit personal bio in profile `Alen` <br>
 
 # Photos
+![Alen](https://i.postimg.cc/wBTbZP3Q/IMG-5899.jpg)
