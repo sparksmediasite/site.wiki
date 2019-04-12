@@ -14,6 +14,7 @@ Current wiki page completed `Nathan`<br>
 Burndown chart initiated for continual updates `Nathan` <br>
 Added ability to upload images `Alen` <br>
 Changed profile photo format to circle `Alen` <br>
+__ Enabled bio changes to save to database __ `Alen` <br>
 
 # Photos
 ![Both ](https://i.postimg.cc/Nf5SfZxJ/IMG-1925.jpg)
