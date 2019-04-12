@@ -15,8 +15,9 @@
 
 # Accomplishments
 
-Completed sprint wiki <br>
-Updated sprint backlog <br> 
+Completed sprint wiki `Nathan` <br>
+Updated sprint backlog `Nathan` <br> 
+Changed logo `Nathan` <br>
 
 # Photos
 
