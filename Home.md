@@ -1,4 +1,4 @@
-![Full Logo](https://imgur.com/2cQRBJL)
+![Full Logo](https://i.postimg.cc/Bv1y3zxW/spark-full-logo.png)
 
 # About Us
 
