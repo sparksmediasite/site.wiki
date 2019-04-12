@@ -16,7 +16,7 @@ __Added ability to upload images__ `Alen` <br>
 Changed profile photo format to circle `Alen` <br>
 __Enabled bio changes to save to database__ `Alen` <br> 
 
-(Bold signifies major user story completed)
+_(Bold signifies major user story completed)_
 # Photos
 ![Both ](https://i.postimg.cc/Nf5SfZxJ/IMG-1925.jpg)
 ![Alen](https://i.postimg.cc/SsxV1zTT/IMG-2488.jpg)
