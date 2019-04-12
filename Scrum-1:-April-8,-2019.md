@@ -28,7 +28,7 @@ Created separate sign-in page `Alen` <br>
 # Photos
 
 ![Alen](https://postimg.cc/623wgcMT) <br>
-![Nathan](https://postimg.cc/9DV6s1MV)
+![Nathan](https://i.postimg.cc/Hk7Tch1J/IMG-2473.jpg)
 
 
 
