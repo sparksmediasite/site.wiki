@@ -20,11 +20,12 @@ Updated sprint backlog `Nathan` <br>
 Changed logo `Nathan` <br>
 Began slideshow `Nathan` <br>
 <br>
-Implemented light and dark mode `Alen` <br>
+__Implemented light and dark mode__ `Alen` <br>
 Implemented search bar `Alen` <br>
 Functionalized navigation bar `Alen` <br>
-Created separate sign-in page `Alen` <br>
+__Created separate sign-in page__ `Alen` <br>
 
+_Bold signifies major user story completed_ 
 # Photos
 
 ![Alen](https://i.postimg.cc/C1C1Z6DC/IMG-2467.jpg) <br>
