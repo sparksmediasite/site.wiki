@@ -18,6 +18,7 @@
 Completed sprint wiki `Nathan` <br>
 Updated sprint backlog `Nathan` <br> 
 Changed logo `Nathan` <br>
+Began slideshow `Nathan` <br>
 
 # Photos
 
