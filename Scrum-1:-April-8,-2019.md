@@ -1,6 +1,6 @@
 # Attendance
 
-`Nathan Chong`: present
+`Nathan Chong`: present <br>
 `Alen Niu`: present
 
 
