@@ -19,7 +19,7 @@ Completed sprint wiki `Nathan` <br>
 Updated sprint backlog `Nathan` <br> 
 Changed logo `Nathan` <br>
 Began slideshow `Nathan` <br>
-***
+**
 Implemented light and dark mode `Alen` <br>
 Implemented search bar `Alen` <br>
 Functionalized navigation bar `Alen` <br>
