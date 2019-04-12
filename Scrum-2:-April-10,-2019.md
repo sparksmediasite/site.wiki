@@ -5,3 +5,12 @@
 
 # Tasks 
 
+`Alen` worked on completing profile page, with fully functional changeable aspects of each profile. 
+
+# Accomplishments 
+
+Added hidden create tweet functions `Alen` <br> 
+Implemented additional buttons and functionalities `Alen` <br>
+Created ability to edit personal bio in profile `Alen` <br>
+
+# Photos
