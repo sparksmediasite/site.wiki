@@ -25,7 +25,6 @@ Implemented search bar `Alen` <br>
 Functionalized navigation bar `Alen` <br>
 __Created separate sign-in page__ `Alen` <br>
 
-_Bold signifies major user story completed_ 
 # Photos
 
 ![Alen](https://i.postimg.cc/C1C1Z6DC/IMG-2467.jpg) <br>
