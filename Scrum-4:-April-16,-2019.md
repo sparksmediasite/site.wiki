@@ -15,4 +15,8 @@ Font found and changed to suit website `Nathan` <br>
 Changed button styles `Alen`
 Added new buttons `Alen`
 
-# Photo
+# Photos
+![1](https://i.postimg.cc/sDXK66xk/IMG-7680.jpg)
+![2](https://i.postimg.cc/pry8ZSCk/IMG-6787.jpg)
+![hockey](https://i.postimg.cc/fLqSJKsd/IMG-3271.jpg)
+(our executive team on 5 minute break)
