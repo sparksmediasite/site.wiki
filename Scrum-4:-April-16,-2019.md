@@ -18,5 +18,5 @@ Added new buttons `Alen`
 # Photos
 ![1](https://i.postimg.cc/sDXK66xk/IMG-7680.jpg)
 ![2](https://i.postimg.cc/pry8ZSCk/IMG-6787.jpg)
-![hockey](https://i.postimg.cc/fLqSJKsd/IMG-3271.jpg)
+![hockey](https://i.postimg.cc/fLqSJKsd/IMG-3271.jpg) <br>
 (our executive team on 5 minute break)
