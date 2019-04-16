@@ -12,7 +12,7 @@
 # Accomplishments 
 Site colour scheme changed to match company colour scheme `Nathan` <br>
 Font found and changed to suit website `Nathan` <br>
-Changed button styles `Alen`
+Changed button styles `Alen` <br>
 Added new buttons `Alen`
 
 # Photos
