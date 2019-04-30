@@ -25,3 +25,4 @@ I want a customized separate login page so that the encryption process is orient
 
 I want a dark and light mode so that I can choose between two themes to suit my mood and environment. `Completed: scrum 1` <br> 
 I want the ability to change the colour theme of the website so that I can choose the visual appeal to suit my mood and environment. <br> 
+
