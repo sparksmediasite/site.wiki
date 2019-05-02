@@ -1,4 +1,4 @@
-#Attendance
+# Attendance
 
 `Nathan Chong`: present <br>
 `Alen Niu`: present <br>
