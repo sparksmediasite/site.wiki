@@ -8,7 +8,9 @@
 
 # As a user with media to share: 
 
-* I want the option to post content that will expire after a certain amount of time so that I can post unimportant  content that will not stay on my profile. <br>
+* I want the option to post content that will expire after a certain amount of time so that I can post unimportant content that will not stay on my profile. <br>
+* I want my posts to be sorted chronologically on my profile page so that I can retrieve previous posts easily. <br>
+* I want the ability to delete my own posts as necessary so that I can control my profile. <br>
 
 ***
 
