@@ -10,7 +10,9 @@ I want to be able to chat directly to followers/following so that I can have pri
 
 I want the option to attach video/sound/photo media so that I can share my non-text content. <br> 
 I want the option to post content that will expire after a certain amount of time so that I can post unimportant content that will not stay on my profile. <br>
-I want the option to change my profile picture independent of my Google account so that I can best express myself through media. 
+I want the option to change my profile picture independent of my Google account so that I can best express myself through media. <br>
+I want to have a music player on the site so I can listen to my favourite music.
+
 
 ***
 
