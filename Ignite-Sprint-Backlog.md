@@ -19,6 +19,8 @@ I want the option to change my profile picture independent of my Google account 
 I want a count for "followers", "posts" and "following" so that I can see the stats behind my account. <br>
 I want an individualized profile page so that I can see my previous posts and my stats. <br>
 I want a customized separate login page so that the encryption process is oriented to and personalized for the customer. <br>
+I want some popular/celebrity users to be able to distinguish themselves so that I can see who are real and fake. <br>
+ 
 
 ***
 
