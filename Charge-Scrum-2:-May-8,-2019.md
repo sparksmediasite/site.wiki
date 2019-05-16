@@ -13,3 +13,6 @@ Transferred all work to new site `Alen` <br>
 Pop-up boxes created `Alen` <br>
 Added Grammarly to the text box `Alen` <br>
 
+# Photos
+![dop](https://i.postimg.cc/90rBW61s/IMG-2628-2.png)
+![la](https://i.postimg.cc/PJw8VTSf/IMG-2629-2.png)
