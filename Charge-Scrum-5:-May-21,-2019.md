@@ -15,3 +15,6 @@ French home page fully optimized with all new functionalities from last scrum `N
 Likes function completed `Alen` <br>
 
 # Photos
+
+![](https://i.postimg.cc/xdcDzHR4/IMG-3808.jpg)
+![](https://i.postimg.cc/0NFgdQX2/IMG-6201.jpg)
