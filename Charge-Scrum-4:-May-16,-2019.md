@@ -11,7 +11,9 @@
 
 # Accomplishments
 Email contact functionality enabled `Nathan` <br> 
-Functionalities to links `Nathan 
+Functionalities to links `Nathan` <br> 
 Profile page optimized `Alen` <br>
 
+
+# Photos
 
