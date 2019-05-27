@@ -9,7 +9,9 @@
 
 # Accomplishments
 SITE COMPLETED `Alen` & `Nathan` <br>
+Followers/Following function initiated `Alen` <br>
 FRENCH SITE COMPLETED `Nathan` <br>
+Website transparency ensured `Nathan` <br>
 
 # Photos
-Unfortunately, none were taken during this Scrum. Please enjoy the numerous other photos from previous scrums. 
+![](https://i.postimg.cc/VvDYBP6x/IMG-6672.jpg)
